@@ -1,5 +1,10 @@
 [
   "Architecture.md",
   "Automation.md",
-  "Home.md"
+  "Data-and-API.md",
+  "Decisions.md",
+  "Development.md",
+  "Home.md",
+  "_Footer.md",
+  "_Sidebar.md"
 ]
